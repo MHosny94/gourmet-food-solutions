@@ -289,6 +289,7 @@
             <button class="btn btn-outline" type="button" id="mailBtn">أو على الإيميل</button>
           </div>
         </div>
+        <p class="form-note consent">بياناتك بتتستخدم من فريق المبيعات عندنا بس عشان نرد على طلبك.</p>
         <p class="form-note">بتوصل بياناتك مرتبة لفريق المبيعات على واتساب بمجرد الضغط على أي زر واتساب في الموقع. بنحفظها على جهازك بس عشان ماتكتبهاش تاني.</p>
         <p class="form-note"><button type="button" class="linkbtn" id="clearData">مسح بياناتي المحفوظة</button></p>
       </form>
@@ -435,11 +436,23 @@
     if(out.length===1)return T.greet;
     return out.join('\n');
   }
-  function openWA(){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(message()),'_blank');}
+  var SHEET_URL = '';
+  var STAGE_1 = 'الخطوة 1', STAGE_SENT = 'تم الإرسال';
+  var RID; try{ RID = localStorage.getItem('gfs_rid'); if(!RID){ RID = 'r'+Date.now().toString(36)+Math.random().toString(36).slice(2,7); localStorage.setItem('gfs_rid', RID); } }catch(e){ RID = 'r'+Date.now().toString(36); }
+  function record(stage){
+    if(!SHEET_URL) return;
+    if(!val('company') && !val('phone')) return;
+    var b = new URLSearchParams();
+    b.set('rid',RID); b.set('stage',stage);
+    FIELDS.forEach(function(id){ b.set(id,val(id)); });
+    b.set('items', list.map(function(i){return i.name;}).join(' | '));
+    try{ fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:b,keepalive:true}); }catch(e){}
+  }
+  function openWA(){record(STAGE_SENT);window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(message()),'_blank');}
   document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
     a.addEventListener('click',function(e){e.preventDefault();openWA();});
   });
-  el('toStep2').onclick=function(){if(step1Ok()){saveProfile();goStep(2);el('quoteForm').scrollIntoView({behavior:'smooth',block:'start'});}};
+  el('toStep2').onclick=function(){if(step1Ok()){saveProfile();record(STAGE_1);goStep(2);el('quoteForm').scrollIntoView({behavior:'smooth',block:'start'});}};
   el('sendBasic').onclick=function(){if(step1Ok()){saveProfile();openWA();}};
   el('backStep1').onclick=function(){goStep(1);};
   el('clearData').onclick=function(){try{localStorage.removeItem('gfs_profile');}catch(e){}FIELDS.forEach(function(id){var e=el(id);if(e)e.value=(e.tagName==='SELECT'?e.options[0].value:'');});goStep(1);};
