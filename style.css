@@ -90,6 +90,12 @@
   .specs span{color:var(--muted)}
   .card-foot{margin-top:auto;padding-top:14px}
   .card-foot .btn{width:100%;justify-content:center;padding:11px 16px;font-size:.9rem}
+  .size-chips{display:flex;flex-wrap:wrap;gap:7px}
+  .size-chips .chip{font-family:inherit;font-size:.8rem;font-weight:700;line-height:1;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:pointer;transition:.15s ease}
+  .size-chips .chip:hover{border-color:var(--green);color:var(--green)}
+  .size-chips .chip.on{background:var(--green);border-color:var(--green);color:#fff}
+  .size-chips .chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
   .card.more{background:var(--green-soft);border-style:dashed;justify-content:center;align-items:center;text-align:center;padding:28px}
 
   /* why */
