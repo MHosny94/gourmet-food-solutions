@@ -1,196 +1,323 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gourmet Food Solutions - B2B Services</title>
-    <style>
-        :root {
-            --primary-green: #2d5a27; 
-            --light-bg: #e8f5e9; 
-            --accent-gold: #b08d57; 
-            --warning-red: #8b0000;
-        }
-
-        body {
-            background-color: var(--light-bg);
-            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
-            margin: 0;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        header {
-            text-align: center;
-            padding: 40px 20px;
-            background: white;
-            border-bottom: 4px solid var(--accent-gold);
-            margin-bottom: 30px;
-        }
-
-        header img { max-width: 280px; }
-
-        /* تنبيه سياسة الطلب */
-        .b2b-notice {
-            background-color: #fff3cd;
-            color: #856404;
-            border: 1px solid #ffeeba;
-            padding: 15px;
-            text-align: center;
-            border-radius: 10px;
-            font-weight: bold;
-            margin-bottom: 30px;
-        }
-
-        .section-title {
-            text-align: center;
-            color: var(--primary-green);
-            margin: 40px 0 20px;
-            font-size: 2rem;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-            margin-bottom: 50px;
-        }
-
-        .feature-box {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            text-align: center;
-            border-bottom: 5px solid var(--accent-gold);
-        }
-
-        .menu-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
-
-        .product-card {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            text-align: center;
-        }
-
-        .product-card img { width: 100%; height: 200px; object-fit: cover; }
-        
-        .contact-info {
-            text-align: center;
-            background: var(--primary-green);
-            color: white;
-            padding: 40px 20px;
-            margin-top: 50px;
-            border-radius: 15px;
-        }
-
-        .contact-info a {
-            color: var(--accent-gold);
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .whatsapp-btn {
-            display: inline-block;
-            background-color: #25D366;
-            color: white;
-            padding: 15px 35px;
-            text-decoration: none;
-            border-radius: 30px;
-            font-weight: bold;
-            margin: 20px 0;
-        }
-
-        .floating-wa {
-            position: fixed;
-            bottom: 25px;
-            right: 25px;
-            background-color: #25D366;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 30px;
-            z-index: 1000;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gourmet Food Solutions | توريد غذائي للفنادق والمطاعم والكافيهات</title>
+<meta name="description" content="جورميه فود سوليوشنز: توريد مصنعات لحوم وأصناف مجهزة لقطاع الفنادق والمطاعم والكافيهات في مصر، من مطابخنا المركزية. اطلب عرض سعر بالكميات والتسليم.">
+<link rel="canonical" href="https://mhosny94.github.io/gourmet-food-solutions/">
+<link rel="alternate" hreflang="ar" href="https://mhosny94.github.io/gourmet-food-solutions/">
+<link rel="alternate" hreflang="en" href="https://mhosny94.github.io/gourmet-food-solutions/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gourmet Food Solutions">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="Gourmet Food Solutions | توريد غذائي للفنادق والمطاعم والكافيهات">
+<meta property="og:description" content="مصنعات لحوم وأصناف مجهزة لقطاع الفنادق والمطاعم والكافيهات، من مطابخنا المركزية. اطلب عرض سعر.">
+<meta property="og:image" content="https://mhosny94.github.io/gourmet-food-solutions/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Gourmet Food Solutions",
+  "url": "https://mhosny94.github.io/gourmet-food-solutions/",
+  "logo": "https://mhosny94.github.io/gourmet-food-solutions/logo.png",
+  "email": "customerservice@gfsegypt.com",
+  "telephone": "+201127557686",
+  "areaServed": {"@type": "Country", "name": "Egypt"}
+}
+</script>
 </head>
 <body>
 
-<header>
-    <img src="logoo.png" alt="Gourmet Food Solutions Logo">
-</header>
-
-<div class="container">
-    
-    <div class="b2b-notice">
-        📢 Important: We exclusively serve Hotels, Restaurants, and Cafés (HORECA). <br>
-        We do not accept individual retail orders.
+<div class="topbar">
+  <div class="wrap">
+    <div><span class="dot"></span>بنخدم قطاع HORECA فقط: فنادق، مطاعم، كافيهات. مفيش بيع قطاعي.</div>
+    <div class="t-right">
+      <a href="tel:+201127557686" dir="ltr">0112 755 7686</a>
+      <a href="mailto:customerservice@gfsegypt.com">customerservice@gfsegypt.com</a>
     </div>
-
-    <h2 class="section-title">Why Choose Gourmet?</h2>
-    <div class="features-grid">
-        <div class="feature-box">
-            <span style="font-size:40px">🏢</span>
-            <h3>B2B Specialist</h3>
-            <p>Tailored food solutions specifically for the HORECA sector.</p>
-        </div>
-        <div class="feature-box">
-            <span style="font-size:40px">🧼</span>
-            <h3>Industrial Hygiene</h3>
-            <p>Strict safety standards for large-scale professional kitchens.</p>
-        </div>
-        <div class="feature-box">
-            <span style="font-size:40px">📦</span>
-            <h3>Bulk Supply</h3>
-            <p>Consistent quality and reliable supply chains for your business.</p>
-        </div>
-    </div>
-
-    <h2 class="section-title">Professional Selection</h2>
-    <div class="menu-grid">
-        <div class="product-card">
-            <img src="Basterma.png" alt="Basterma">
-            <div class="product-info"><h3>Basterma</h3></div>
-        </div>
-        <div class="product-card">
-            <img src="Grison.png" alt="Grison">
-            <div class="product-info"><h3>Grison</h3></div>
-        </div>
-        <div class="product-card">
-            <img src="Pepperoni.png" alt="Pepperoni">
-            <div class="product-info"><h3>Pepperoni</h3></div>
-        </div>
-        <div class="product-card">
-            <img src="Beef Sausage with Paprika.png" alt="Beef Sausage">
-            <div class="product-info"><h3>Beef Sausage</h3></div>
-        </div>
-    </div>
-
-    <div class="contact-info">
-        <h2>Partner With Us</h2>
-        <p>For inquiries and professional orders, contact our customer service:</p>
-        <p>📧 Email: <a href="mailto:customerservice@gfsegypt.com">customerservice@gfsegypt.com</a></p>
-        <a href="https://wa.me/201144455889" class="whatsapp-btn">Inquiry via WhatsApp</a>
-    </div>
-
+  </div>
 </div>
 
-<a href="https://wa.me/201144455889" class="floating-wa">💬</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="logo.png" alt="Gourmet Food Solutions" width="560" height="140"></a>
+    <nav class="nav-links">
+      <a href="#products">المنتجات</a>
+      <a href="#quote">اطلب عرض سعر</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="lang" href="en.html" hreflang="en">EN</a>
+      <a class="btn btn-primary" href="#quote">اطلب عرض سعر</a>
+    </div>
+  </div>
+</header>
 
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">قطاع HORECA</span>
+          <h1>توريد غذائي <em>للفنادق والمطاعم والكافيهات</em></h1>
+          <p class="lead">مصنعات لحوم وأصناف مجهزة لقطاع الفنادق والمطاعم والكافيهات، من مطابخنا المركزية. اختار الأصناف اللي محتاجها وابعت طلبك، وهنبعتلك عرض سعر بالكميات والتسليم.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#quote">اطلب عرض سعر
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/201127557686?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.7.7-.9 1.6-.7 2.5.3 1.3 1.1 2.5 2 3.5a9 9 0 0 0 3.2 2.1c1.2.4 2.2.4 3-.2.3-.2.6-.6.6-1 0-.3 0-.5-.1-.6l-.3-.2z"/></svg>
+              كلّمنا على واتساب
+            </a>
+          </div>
+          <div class="hero-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1f4022" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            بنخدم الفنادق والمطاعم والكافيهات فقط، مفيش بيع قطاعي.
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="hero.jpg" alt="مصنعات لحوم جورميه" width="1000" height="900" fetchpriority="high">
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>جودة</b><span>في كل طلب</span></div>
+        <div class="stat"><b>اعتمادية</b><span>في التوريد</span></div>
+        <div class="stat"><b>خبرة</b><span>في تجهيز الأغذية</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">المنتجات</span>
+        <h2>أصناف متاحة للتوريد</h2>
+        <p class="lead">اختار الأصناف اللي تناسب مطبخك وضيفها لقائمة الطلب، وابعت الطلب في خطوة واحدة.</p>
+      </div>
+
+      <div class="grid-products" id="productGrid">
+        <article class="card" data-cat="meat">
+          <div class="card-img"><img src="basterma.jpg" alt="بسطرمة جورميه" loading="lazy" width="800" height="600"><span class="card-tag">مصنعات لحوم</span></div>
+          <div class="card-body">
+            <h3>بسطرمة</h3>
+            <div class="card-foot"><button class="btn btn-outline add" data-name="بسطرمة" data-img="basterma.jpg">أضف لقائمة الطلب</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="meat">
+          <div class="card-img"><img src="grison.jpg" alt="جريسون جورميه" loading="lazy" width="800" height="600"><span class="card-tag">مصنعات لحوم</span></div>
+          <div class="card-body">
+            <h3>جريسون</h3>
+            <div class="card-foot"><button class="btn btn-outline add" data-name="جريسون" data-img="grison.jpg">أضف لقائمة الطلب</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="meat">
+          <div class="card-img"><img src="pepperoni.jpg" alt="بيبروني جورميه" loading="lazy" width="800" height="600"><span class="card-tag">مصنعات لحوم</span></div>
+          <div class="card-body">
+            <h3>بيبروني</h3>
+            <div class="card-foot"><button class="btn btn-outline add" data-name="بيبروني" data-img="pepperoni.jpg">أضف لقائمة الطلب</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="meat">
+          <div class="card-img"><img src="beef-sausage.jpg" alt="سجق بقري بالفلفل" loading="lazy" width="800" height="600"><span class="card-tag">مصنعات لحوم</span></div>
+          <div class="card-body">
+            <h3>سجق بقري بالفلفل</h3>
+            <div class="card-foot"><button class="btn btn-outline add" data-name="سجق بقري بالفلفل" data-img="beef-sausage.jpg">أضف لقائمة الطلب</button></div>
+          </div>
+        </article>
+
+        <article class="card more" data-cat="more">
+          <div class="card-body">
+            <h3>قوائم مخصصة</h3>
+            <p>بنجهز قوائم حسب طلب العميل وننتج بكميات كبيرة. ابعت التفاصيل وهنرد عليك.</p>
+            <div class="card-foot"><a class="btn btn-gold" href="#quote">اطلب تفاصيل</a></div>
+          </div>
+        </article>
+
+        <article class="card more" data-cat="more">
+          <div class="card-body">
+            <h3>مش لاقي صنفك؟</h3>
+            <p>ابعت اسم الصنف على واتساب وهنقولك متاح ولا لأ.</p>
+            <div class="card-foot"><a class="btn btn-primary" href="https://wa.me/201127557686" target="_blank" rel="noopener">اسأل على واتساب</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote">
+    <div class="wrap quote-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(176,141,87,.18)">اطلب عرض سعر</span>
+        <h2>ابعت طلبك وهنرد عليك بعرض سعر</h2>
+        <p class="lead">اكتب بياناتك والأصناف والكميات اللي محتاجها، وهنرجعلك بالسعر والتسليم.</p>
+        <ul class="quote-points">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>بياناتك بتوصل لفريق المبيعات بس.</li>
+        </ul>
+      </div>
+
+      <form class="form-card" id="quoteForm" novalidate>
+        <div class="selected-box" id="selectedBox" hidden></div>
+        <div class="form-row">
+          <div class="field"><label for="company">اسم الشركة / المطعم</label><input id="company" name="company" required placeholder="مثال: فندق النيل"></div>
+          <div class="field"><label for="person">اسمك</label><input id="person" name="person" required placeholder="الاسم"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="phone">موبايل / واتساب</label><input id="phone" name="phone" type="tel" required placeholder="01xxxxxxxxx"></div>
+          <div class="field"><label for="city">المدينة</label><input id="city" name="city" placeholder="القاهرة، الجيزة، الإسكندرية..."></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="type">نوع النشاط</label>
+            <select id="type" name="type">
+              <option>فندق</option><option>مطعم</option><option>كافيه</option><option>كاترينج</option><option>موزع</option>
+            </select>
+          </div>
+          <div class="field"><label for="volume">الكمية الشهرية التقديرية</label><input id="volume" name="volume" placeholder="مثال: 300 كجم"></div>
+        </div>
+        <div class="field"><label for="notes">ملاحظات (أصناف، تعبئة، مواعيد)</label><textarea id="notes" name="notes" rows="3" placeholder="اكتب الأصناف اللي محتاجها وأي تفاصيل"></textarea></div>
+        <div class="form-actions">
+          <button class="btn btn-wa" type="submit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z"/></svg>
+            ابعت الطلب على واتساب
+          </button>
+          <button class="btn btn-outline" type="button" id="mailBtn">أو على الإيميل</button>
+        </div>
+        <p class="form-note">بالضغط على الإرسال هيفتح واتساب برسالة فيها تفاصيل طلبك، وتبعت من رقمك.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="logo-light.png" alt="Gourmet Food Solutions" width="560" height="140">
+        <p style="margin:0 0 14px;max-width:36ch">حلول غذائية للفنادق والمطاعم والكافيهات: قوائم مخصصة وإنتاج بكميات كبيرة.</p>
+        <p style="margin:0;font-size:.82rem;color:#8b9385">قطاع HORECA فقط. مفيش بيع قطاعي.</p>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><a href="tel:+201127557686" dir="ltr">0112 755 7686</a></li>
+          <li><a href="https://wa.me/201127557686" target="_blank" rel="noopener">واتساب المبيعات</a></li>
+          <li><a href="mailto:customerservice@gfsegypt.com">customerservice@gfsegypt.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul>
+          <li><a href="#products">المنتجات</a></li>
+          <li><a href="#quote">اطلب عرض سعر</a></li>
+          <li><a href="en.html" lang="en">English version</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Gourmet Food Solutions. كل الحقوق محفوظة.</span>
+      <span>قطاع HORECA</span>
+    </div>
+  </div>
+</footer>
+
+<button class="fab" id="fab">قائمة الطلب <span class="count" id="fabCount">0</span></button>
+
+<div class="drawer" id="drawer">
+  <div class="drawer-panel">
+    <div class="drawer-head">
+      <b>قائمة الطلب</b>
+      <button class="close" id="closeDrawer" aria-label="إغلاق">&times;</button>
+    </div>
+    <div id="drawerItems"></div>
+    <div class="drawer-foot">
+      <a class="btn btn-primary" href="#quote" id="goQuote">كمّل بياناتك وابعت الطلب</a>
+    </div>
+  </div>
+</div>
+
+<div class="mobile-bar">
+  <a class="m2" href="https://wa.me/201127557686" target="_blank" rel="noopener">واتساب</a>
+  <a class="m1" href="#quote">عرض سعر</a>
+  <a class="m3" href="tel:+201127557686">اتصال</a>
+</div>
+
+<script>
+(function(){
+  var WA = "201127557686";
+  var list = [];
+  try { list = JSON.parse(localStorage.getItem('gfs_list')||'[]'); } catch(e){ list=[]; }
+  var fab = document.getElementById('fab'), fabCount = document.getElementById('fabCount');
+  var drawer = document.getElementById('drawer'), itemsEl = document.getElementById('drawerItems');
+  var selectedBox = document.getElementById('selectedBox');
+
+  function save(){ try{ localStorage.setItem('gfs_list', JSON.stringify(list)); }catch(e){} }
+  function render(){
+    fabCount.textContent = list.length;
+    fab.classList.toggle('show', list.length>0);
+    itemsEl.innerHTML = '';
+    list.forEach(function(it,i){
+      var d = document.createElement('div'); d.className='drawer-item';
+      d.innerHTML = '<img src="'+it.img+'" alt=""><div><b></b><span>الكمية تُحدد في العرض</span></div><button type="button">حذف</button>';
+      d.querySelector('b').textContent = it.name;
+      d.querySelector('button').onclick = function(){ list.splice(i,1); save(); render(); };
+      itemsEl.appendChild(d);
+    });
+    if(list.length){
+      selectedBox.hidden = false;
+      selectedBox.innerHTML = '<b>الأصناف المختارة:</b> ' + list.map(function(i){return i.name;}).join('، ');
+    } else { selectedBox.hidden = true; }
+  }
+  document.querySelectorAll('.add').forEach(function(b){
+    b.addEventListener('click', function(){
+      var name = b.dataset.name;
+      if(!list.some(function(i){return i.name===name;})){
+        list.push({name:name, img:b.dataset.img});
+        save(); render();
+      }
+      drawer.classList.add('open');
+    });
+  });
+  document.getElementById('closeDrawer').onclick = function(){ drawer.classList.remove('open'); };
+  drawer.addEventListener('click', function(e){ if(e.target===drawer) drawer.classList.remove('open'); });
+  fab.onclick = function(){ drawer.classList.add('open'); };
+  document.getElementById('goQuote').onclick = function(){ drawer.classList.remove('open'); };
+
+  function message(){
+    var f = function(id){ var el=document.getElementById(id); return (el && el.value || '').trim(); };
+    var lines = ['طلب عرض سعر - Gourmet Food Solutions'];
+    if(f('company')) lines.push('الشركة/المطعم: '+f('company'));
+    if(f('person')) lines.push('الاسم: '+f('person'));
+    if(f('phone')) lines.push('الموبايل: '+f('phone'));
+    if(f('city')) lines.push('المدينة: '+f('city'));
+    if(f('type')) lines.push('نوع النشاط: '+f('type'));
+    if(list.length) lines.push('الأصناف: '+list.map(function(i){return i.name;}).join('، '));
+    if(f('volume')) lines.push('الكمية الشهرية: '+f('volume'));
+    if(f('notes')) lines.push('ملاحظات: '+f('notes'));
+    return lines.join('\n');
+  }
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!document.getElementById('company').value.trim() || !document.getElementById('phone').value.trim()){
+      alert('اكتب اسم الشركة ورقم الموبايل على الأقل.');
+      return;
+    }
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(message()), '_blank');
+  });
+  document.getElementById('mailBtn').onclick = function(){
+    var subject = encodeURIComponent('طلب عرض سعر - ' + (document.getElementById('company').value||''));
+    window.location.href = 'mailto:customerservice@gfsegypt.com?subject='+subject+'&body='+encodeURIComponent(message());
+  };
+  render();
+})();
+</script>
 </body>
 </html>

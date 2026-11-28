@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mhosny94.github.io/gourmet-food-solutions/sitemap.xml
