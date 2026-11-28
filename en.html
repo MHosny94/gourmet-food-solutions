@@ -444,8 +444,8 @@
     if(!val('company') && !val('phone')) return;
     var b = new URLSearchParams();
     b.set('rid',RID); b.set('stage',stage);
-    FIELDS.forEach(function(id){ b.set(id,val(id)); });
-    b.set('items', list.map(function(i){return i.name;}).join(' | '));
+    FIELDS.forEach(function(id){ var x=val(id); if(x) b.set(id,x); });
+    var it=list.map(function(i){return i.name;}).join(' | '); if(it) b.set('items',it);
     try{ fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:b,keepalive:true}); }catch(e){}
   }
   function openWA(){record(STAGE_SENT);window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(message()),'_blank');}
