@@ -187,6 +187,7 @@
     .hero{padding:34px 0 26px}
     section{padding:46px 0}
     .hero-badge{inset-inline-start:10px;inset-block-end:-14px;padding:10px 14px}
+    .nav-cta .btn-primary{display:none}
     .hero-actions{flex-direction:column}
     .hero-actions .btn{width:100%;justify-content:center}
     .hero .lead{font-size:1.02rem}
