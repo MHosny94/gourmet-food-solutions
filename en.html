@@ -436,7 +436,7 @@
     if(out.length===1)return T.greet;
     return out.join('\n');
   }
-  var SHEET_URL = '';
+  var SHEET_URL = 'https://script.google.com/macros/s/AKfycbzbry7vuTOqKkbvh2nNtBVfRVjzZucGVDp7xfc0tRMTwi9_ffDzIfrBOPnTpYQbhDie/exec';
   var STAGE_1 = 'Step 1', STAGE_SENT = 'Sent';
   var RID; try{ RID = localStorage.getItem('gfs_rid'); if(!RID){ RID = 'r'+Date.now().toString(36)+Math.random().toString(36).slice(2,7); localStorage.setItem('gfs_rid', RID); } }catch(e){ RID = 'r'+Date.now().toString(36); }
   function record(stage){
